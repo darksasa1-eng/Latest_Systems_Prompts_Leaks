@@ -8,6 +8,7 @@ This is a provider-first file collection. Public accessibility alone does not es
 | Aider prompt-source copies | Apache-2.0; preserve licenses/Aider-Apache-2.0.txt and pinned source records in metadata/sources.json |
 | New Cline, Roo Code, Continue, Gemini CLI, Codex, and Goose additions | Apache-2.0; preserve the corresponding licenses/PROJECT/LICENSE files, original notices, and Codex NOTICE |
 | New OpenCode additions | MIT; preserve licenses/OpenCode/LICENSE and its copyright notice |
+| New Browser Use, OpenHands, DeepAgents, DeerFlow, and Open Deep Research additions | MIT; preserve the corresponding licenses/PROJECT/LICENSE and Browser Use historical-release notice |
 | This repository's own verification code, tests, documentation, and designed assets | MIT under LICENSE-CODE |
 
 The root LICENSE contains the collection's CC0 designation. It is not a blanket waiver of other parties' rights. Product names and marks remain the property of their owners. No endorsement, current-deployment attestation, or exclusive authorship of the collected prompts is claimed.

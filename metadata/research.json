@@ -61,5 +61,61 @@
     "added_files": 7,
     "license": "Apache-2.0",
     "destination": "Goose/2026-12-05"
+  },
+  {
+    "project": "BrowserUse",
+    "repository": "https://github.com/browser-use/browser-use",
+    "commit": "f109c3840bbbc707277928d5ffc0b3d3626f261b",
+    "captured_on": "2026-12-05",
+    "added_files": 3,
+    "license": "MIT",
+    "destination": "BrowserUse/2026-12-05",
+    "edition": "0.3.0",
+    "additional_revisions": [
+      {
+        "ref": "0.7.12",
+        "commit": "da254a10874d5ae05d104632d8cc090b71ce599d"
+      }
+    ]
+  },
+  {
+    "project": "OpenHands",
+    "repository": "https://github.com/OpenHands/software-agent-sdk",
+    "commit": "c3ee97ff651e1ed9876ba535777f817d7e2e410e",
+    "captured_on": "2026-12-05",
+    "added_files": 2,
+    "license": "MIT",
+    "destination": "OpenHands/2026-12-05",
+    "edition": "0.3.0"
+  },
+  {
+    "project": "DeepAgents",
+    "repository": "https://github.com/langchain-ai/deepagents",
+    "commit": "7053b25f9e6caa3665de8b0b1b8d5f75b5da59ef",
+    "captured_on": "2026-12-05",
+    "added_files": 4,
+    "license": "MIT",
+    "destination": "DeepAgents/2026-12-05",
+    "edition": "0.3.0"
+  },
+  {
+    "project": "DeerFlow",
+    "repository": "https://github.com/bytedance/deer-flow",
+    "commit": "27693b167dd2287a6c6450f0d1bfdc660dac2623",
+    "captured_on": "2026-12-05",
+    "added_files": 2,
+    "license": "MIT",
+    "destination": "DeerFlow/2026-12-05",
+    "edition": "0.3.0"
+  },
+  {
+    "project": "OpenDeepResearch",
+    "repository": "https://github.com/langchain-ai/open_deep_research",
+    "commit": "1b7d2e80db9faa586165c60e09096dbbfd483a64",
+    "captured_on": "2026-12-05",
+    "added_files": 7,
+    "license": "MIT",
+    "destination": "OpenDeepResearch/2026-12-05",
+    "edition": "0.3.0"
   }
 ]

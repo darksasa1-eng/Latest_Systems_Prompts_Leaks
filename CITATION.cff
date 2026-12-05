@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: 'Cite this collection edition for its curation and metadata; cite original pinned sources for individual third-party prompts.'
+title: 'Latest Systems Prompts Leaks: Public System Prompts and AI Agent Instructions'
+type: dataset
+version: 0.3.0
+date-released: '2026-12-05'
+url: 'https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks'
+repository-code: 'https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks'
+authors:
+  - family-names: 'darksasa1-eng'
+    affiliation: 'Collection maintainer; not the author of third-party prompt texts'
+keywords:
+  - system prompts
+  - AI agents
+  - prompt engineering
+  - open-source research

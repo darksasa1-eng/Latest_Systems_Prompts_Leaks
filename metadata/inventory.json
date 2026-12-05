@@ -4222,6 +4222,21 @@
       "sha256": "e161d8963ac005ff7b3add161c610d83ac5077af4bc6bacafb01b793c8accabf"
     },
     {
+      "path": "BrowserUse/2026-12-05/current-system-prompt.md",
+      "bytes": 6285,
+      "sha256": "01cd1da6278fdb263bcca92a24adf61a949efd26445a54a8cfab373a1c506023"
+    },
+    {
+      "path": "BrowserUse/2026-12-05/release-0.7.12/system_prompt.md",
+      "bytes": 16358,
+      "sha256": "ba53f9b70896b25422538ae255f45e8e99c126097aa9156955afaf78c4968ab3"
+    },
+    {
+      "path": "BrowserUse/2026-12-05/release-0.7.12/system_prompt_no_thinking.md",
+      "bytes": 16257,
+      "sha256": "43791a03be4686894c2d18d85c1cdd4e03099f364b2a6b7df902fe35ce7843a1"
+    },
+    {
       "path": "Cline/2026-12-05/source/sdk/packages/core/src/cloud/computer-use-prompt.ts.txt",
       "bytes": 6021,
       "sha256": "50c95e36a6fa6a23fe005f7121d5d4f1f57f0fc070fd97c3e19b6a1ef945f74a"
@@ -4337,9 +4352,39 @@
       "sha256": "d0b29a77fd270b80562eaa91eb79a902658ba248188d07e27d54c1752cdc0ec5"
     },
     {
+      "path": "DeepAgents/2026-12-05/code-system-prompt.md",
+      "bytes": 8913,
+      "sha256": "a5e75d84d86a82d3c8234a0d41fc42a84bb13dc3f4b086d86b9859c95867b416"
+    },
+    {
+      "path": "DeepAgents/2026-12-05/memory-system-prompt.md",
+      "bytes": 5122,
+      "sha256": "b86e8c58cf861e64ecc965195e109e36cb2c04b9197772873c8ccfd0cd172836"
+    },
+    {
+      "path": "DeepAgents/2026-12-05/quickjs-subagent-system-prompt.md",
+      "bytes": 8613,
+      "sha256": "8b0dc2861f789703c0e1bf067d9fe41e0efd495c6e8db7adec9e1ea185ad30d7"
+    },
+    {
+      "path": "DeepAgents/2026-12-05/skills-system-prompt.md",
+      "bytes": 1856,
+      "sha256": "e673169eda55ef656ac899a1347d3c370c8aa5c4f96a654c67834d98fcb3b0d1"
+    },
+    {
       "path": "DeepSeek/deepseek-chat.md",
       "bytes": 438,
       "sha256": "97bae42325c8efc78e84b8c28409953a42d59e76581efe2eacac08c33c5748e2"
+    },
+    {
+      "path": "DeerFlow/2026-12-05/lead-agent-system-template.md",
+      "bytes": 7050,
+      "sha256": "c5d041697ca07b41d65a9a2b8c861f1a38d64ea6633cdbea9a43cb91e467c581"
+    },
+    {
+      "path": "DeerFlow/2026-12-05/memory-update-system-prompt.md",
+      "bytes": 12209,
+      "sha256": "f905342e67a0ee4515e083557b85662e6d53d21d103e1db4965afcb9aa193de6"
     },
     {
       "path": "GLM/agents/Explore.md",
@@ -11705,6 +11750,51 @@
       "path": "OpenCode/2026-12-05/system.txt",
       "bytes": 1035,
       "sha256": "ea6fc452d3c2e499b357aa6dac18b3db050a8c5336c01922bd7036f582f7134c"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/clarify-with-user-instructions.md",
+      "bytes": 2062,
+      "sha256": "ec4ad8fc96d8c042b6adc32b1cbaf09c03a012359202db39645b4e0a9941b9cd"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/compress-research-system-prompt.md",
+      "bytes": 2568,
+      "sha256": "43fda6bc8f761269744ba3b795d44e215b844a5a59d8d8e24a8659075aaa1bf1"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/final-report-generation-prompt.md",
+      "bytes": 4405,
+      "sha256": "592061527f793b5d9cdc2673e2b4b63e7520bb3acb10370a8d2bdabd39882008"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/lead-researcher-prompt.md",
+      "bytes": 3276,
+      "sha256": "5b50e5c7d86ffc9c5cafe0643526eba09fc1bda2ae2953f7af71b7caf4ca14f0"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/research-system-prompt.md",
+      "bytes": 2114,
+      "sha256": "f3648bf310fd067324589b691d612c39b954e9925e838d0a304b59c35e2ba3aa"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/summarize-webpage-prompt.md",
+      "bytes": 4159,
+      "sha256": "e3236035e2ff37d2fda3cb67cf38b44bb62377da90a42058929f0e2c54103414"
+    },
+    {
+      "path": "OpenDeepResearch/2026-12-05/transform-messages-into-research-topic-prompt.md",
+      "bytes": 1945,
+      "sha256": "b362fe2192557e3bf02d87178ef2d3e4d747abf3c4f495fa4e37b853f36ae919"
+    },
+    {
+      "path": "OpenHands/2026-12-05/planning-system-section.md",
+      "bytes": 5265,
+      "sha256": "101223528326205c204ce086f487d758e42f88bc89d77cb43e24d94b3b9c67b4"
+    },
+    {
+      "path": "OpenHands/2026-12-05/security-system-section.md",
+      "bytes": 2497,
+      "sha256": "1e91008e1a9ffae8720884e8282b5ae8b3658e97fa36f9d6efb7a5072fda474b"
     },
     {
       "path": "Perplexity/comet-browser-assistant.md",

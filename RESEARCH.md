@@ -1,8 +1,24 @@
-# Newly researched public prompt material
+# Public-source system-prompt research log
 
 Research capture date: 2026-12-05. These additions came from public project repositories, not invented templates, private accounts, or this assistant's hidden instructions. Commits and per-file source links are pinned in metadata/sources.json.
 
-## New additions
+## Edition 0.3.0: longer prompt texts
+
+This batch adds **18 actual public prompt texts or sections** from Browser Use, OpenHands, DeepAgents, DeerFlow, and Open Deep Research. No prompt-building source-code copies were added in this batch. Nine files exceed 5000 characters; the longest two exceed 16000 and are clearly labeled historical Browser Use 0.7.12 release references.
+
+[Open the long-form reading list](LONG_PROMPTS.md) · [Edition metadata](metadata/edition.json)
+
+| Project | New files | Source scope | Folder |
+| --- | ---: | --- | --- |
+| Browser Use | 3 | Current public source plus two explicit 0.7.12 release references | [BrowserUse](BrowserUse/2026-12-05/) |
+| OpenHands | 2 | Planning and security system sections | [OpenHands](OpenHands/2026-12-05/) |
+| DeepAgents | 4 | Coding, QuickJS subagent, memory, and skills instructions | [DeepAgents](DeepAgents/2026-12-05/) |
+| DeerFlow | 2 | Lead-agent template and memory-update system message | [DeerFlow](DeerFlow/2026-12-05/) |
+| Open Deep Research | 7 | Research, supervision, compression, clarification, and reporting workflows | [OpenDeepResearch](OpenDeepResearch/2026-12-05/) |
+
+The repository now has 124 researched additions across twelve projects, alongside the 2325 base-snapshot/alias files and seventeen previously attributed Aider files: **2466 stored provider files in 28 root-level folders**. File counts are not a claim of that many complete runtime prompts.
+
+## Edition 0.2.0: initial researched additions
 
 | Project | Public source | Pinned commit | Added files | Local folder |
 | --- | --- | --- | ---: | --- |
@@ -43,11 +59,11 @@ Source files were read and statically parsed, never imported or executed. Templa
 
 ## Coverage of the base collection
 
-All 2286 regular provider files from the initial public snapshot remain present at the corresponding root-level provider paths. Five internal aliases were resolved into 39 regular files, preserving their accessible content without filesystem symlinks. This gives 2325 base-snapshot files plus 17 existing Aider files and 106 new researched files: 2448 provider files in total.
+All 2286 regular provider files from the initial public snapshot remain present at the corresponding root-level provider paths. Five internal aliases were resolved into 39 regular files, preserving their accessible content without filesystem symlinks. At edition 0.2.0, this gave 2325 base-snapshot files plus 17 existing Aider files and 106 researched files: 2448 provider files. Edition 0.3.0 adds eighteen further prompt texts/sections.
 
 Base coverage, stored hashes, and raw-versus-normalized hashes are tracked in metadata/base-inventory.json. Supporting code, schemas, and assets are preserved for completeness, but totals are file counts rather than claims of 2448 complete system prompts.
 
-## Per-file source index
+## Per-file source index for edition 0.2.0
 
 Every newly added public-source file below has a pinned official source and an explicit representation. Existing attributed Aider records are listed in metadata/sources.json as well.
 
@@ -159,3 +175,26 @@ Every newly added public-source file below has a pinned official source and an e
 | [RooCode/2026-12-05/source/src/core/prompts/sections/tool-use-guidelines.ts.txt](RooCode/2026-12-05/source/src/core/prompts/sections/tool-use-guidelines.ts.txt) | verbatim-prompt-source | [Source](https://github.com/RooCodeInc/Roo-Code/blob/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/core/prompts/sections/tool-use-guidelines.ts) |
 | [RooCode/2026-12-05/source/src/core/prompts/sections/tool-use.ts.txt](RooCode/2026-12-05/source/src/core/prompts/sections/tool-use.ts.txt) | verbatim-prompt-source | [Source](https://github.com/RooCodeInc/Roo-Code/blob/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/core/prompts/sections/tool-use.ts) |
 | [RooCode/2026-12-05/source/src/core/prompts/system.ts.txt](RooCode/2026-12-05/source/src/core/prompts/system.ts.txt) | verbatim-prompt-source | [Source](https://github.com/RooCodeInc/Roo-Code/blob/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/core/prompts/system.ts) |
+
+## Pinned sources for edition 0.3.0
+
+| Stored prompt | Representation | Characters | Pinned public source |
+| --- | --- | ---: | --- |
+| [BrowserUse/2026-12-05/current-system-prompt.md](BrowserUse/2026-12-05/current-system-prompt.md) | static-system-prompt | 6285 | [Source](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/browser_use/agent/prompt.py) |
+| [BrowserUse/2026-12-05/release-0.7.12/system_prompt.md](BrowserUse/2026-12-05/release-0.7.12/system_prompt.md) | verbatim-prompt-text | 16350 | [Source](https://github.com/browser-use/browser-use/blob/da254a10874d5ae05d104632d8cc090b71ce599d/browser_use/agent/system_prompt.md) |
+| [BrowserUse/2026-12-05/release-0.7.12/system_prompt_no_thinking.md](BrowserUse/2026-12-05/release-0.7.12/system_prompt_no_thinking.md) | verbatim-prompt-text | 16249 | [Source](https://github.com/browser-use/browser-use/blob/da254a10874d5ae05d104632d8cc090b71ce599d/browser_use/agent/system_prompt_no_thinking.md) |
+| [DeepAgents/2026-12-05/code-system-prompt.md](DeepAgents/2026-12-05/code-system-prompt.md) | verbatim-prompt-text | 8859 | [Source](https://github.com/langchain-ai/deepagents/blob/7053b25f9e6caa3665de8b0b1b8d5f75b5da59ef/libs/code/deepagents_code/system_prompt.md) |
+| [DeepAgents/2026-12-05/memory-system-prompt.md](DeepAgents/2026-12-05/memory-system-prompt.md) | static-prompt-fragment | 5120 | [Source](https://github.com/langchain-ai/deepagents/blob/7053b25f9e6caa3665de8b0b1b8d5f75b5da59ef/libs/deepagents/deepagents/middleware/memory.py) |
+| [DeepAgents/2026-12-05/quickjs-subagent-system-prompt.md](DeepAgents/2026-12-05/quickjs-subagent-system-prompt.md) | static-system-prompt | 8597 | [Source](https://github.com/langchain-ai/deepagents/blob/7053b25f9e6caa3665de8b0b1b8d5f75b5da59ef/libs/partners/quickjs/langchain_quickjs/_prompt.py) |
+| [DeepAgents/2026-12-05/skills-system-prompt.md](DeepAgents/2026-12-05/skills-system-prompt.md) | static-prompt-fragment | 1856 | [Source](https://github.com/langchain-ai/deepagents/blob/7053b25f9e6caa3665de8b0b1b8d5f75b5da59ef/libs/deepagents/deepagents/middleware/skills.py) |
+| [DeerFlow/2026-12-05/lead-agent-system-template.md](DeerFlow/2026-12-05/lead-agent-system-template.md) | static-system-prompt | 7022 | [Source](https://github.com/bytedance/deer-flow/blob/27693b167dd2287a6c6450f0d1bfdc660dac2623/backend/packages/harness/deerflow/agents/lead_agent/prompt.py) |
+| [DeerFlow/2026-12-05/memory-update-system-prompt.md](DeerFlow/2026-12-05/memory-update-system-prompt.md) | structured-system-message | 12207 | [Source](https://github.com/bytedance/deer-flow/blob/27693b167dd2287a6c6450f0d1bfdc660dac2623/backend/packages/harness/deerflow/agents/memory/backends/deermem/deermem/core/prompts/memory_update.chat.yaml) |
+| [OpenDeepResearch/2026-12-05/clarify-with-user-instructions.md](OpenDeepResearch/2026-12-05/clarify-with-user-instructions.md) | static-workflow-prompt | 2062 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/compress-research-system-prompt.md](OpenDeepResearch/2026-12-05/compress-research-system-prompt.md) | static-workflow-prompt | 2568 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/final-report-generation-prompt.md](OpenDeepResearch/2026-12-05/final-report-generation-prompt.md) | static-workflow-prompt | 4405 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/lead-researcher-prompt.md](OpenDeepResearch/2026-12-05/lead-researcher-prompt.md) | static-workflow-prompt | 3272 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/research-system-prompt.md](OpenDeepResearch/2026-12-05/research-system-prompt.md) | static-workflow-prompt | 2114 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/summarize-webpage-prompt.md](OpenDeepResearch/2026-12-05/summarize-webpage-prompt.md) | static-workflow-prompt | 4158 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenDeepResearch/2026-12-05/transform-messages-into-research-topic-prompt.md](OpenDeepResearch/2026-12-05/transform-messages-into-research-topic-prompt.md) | static-workflow-prompt | 1945 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
+| [OpenHands/2026-12-05/planning-system-section.md](OpenHands/2026-12-05/planning-system-section.md) | static-prompt-fragment | 5265 | [Source](https://github.com/OpenHands/software-agent-sdk/blob/c3ee97ff651e1ed9876ba535777f817d7e2e410e/openhands-sdk/openhands/sdk/context/prompts/sections/planning.py) |
+| [OpenHands/2026-12-05/security-system-section.md](OpenHands/2026-12-05/security-system-section.md) | static-prompt-fragment | 2494 | [Source](https://github.com/OpenHands/software-agent-sdk/blob/c3ee97ff651e1ed9876ba535777f817d7e2e410e/openhands-sdk/openhands/sdk/context/prompts/sections/static.py) |
