@@ -1,0 +1,43 @@
+{
+  "captured_on": "2026-12-05",
+  "provider_folders": 23,
+  "files": 2448,
+  "bytes": 58320501,
+  "base_snapshot_files": 2325,
+  "existing_attributed_files": 17,
+  "new_researched_files": 106,
+  "new_research_projects": 7,
+  "new_research_representations": {
+    "static-constant-assembly": 3,
+    "static-prompt-fragment": 41,
+    "static-template-literal": 3,
+    "verbatim-prompt-source": 22,
+    "verbatim-prompt-text": 37
+  },
+  "provider_counts": {
+    "Aider": 17,
+    "Anthropic": 827,
+    "Cline": 8,
+    "Continue": 5,
+    "Cursor": 10,
+    "DeepSeek": 1,
+    "GLM": 90,
+    "Google": 122,
+    "Goose": 7,
+    "Kimi": 2,
+    "Meta": 747,
+    "Microsoft": 5,
+    "MiniMax": 2,
+    "Misc": 27,
+    "Mistral": 2,
+    "Notion": 1,
+    "OpenAI": 461,
+    "OpenCode": 7,
+    "Perplexity": 8,
+    "Pi": 1,
+    "Qwen": 3,
+    "RooCode": 19,
+    "xAI": 76
+  },
+  "identical_byte_duplicate_groups": 120
+}

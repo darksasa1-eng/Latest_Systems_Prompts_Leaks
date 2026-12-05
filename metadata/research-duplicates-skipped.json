@@ -1,0 +1,14 @@
+[
+  {
+    "project": "GeminiCLI",
+    "source_path": "packages/core/src/prompts/snippets.legacy.ts",
+    "representation": "static-prompt-fragment",
+    "reason": "same-normalized-bytes-already-present"
+  },
+  {
+    "project": "Codex",
+    "source_path": "codex-rs/core/gpt-5.2-codex_prompt.md",
+    "representation": "verbatim-prompt-text",
+    "reason": "same-normalized-bytes-already-present"
+  }
+]

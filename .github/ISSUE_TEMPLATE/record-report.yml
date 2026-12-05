@@ -6,8 +6,8 @@ body:
   - type: input
     id: record
     attributes:
-      label: Catalog record ID
-      description: Use the ID from catalog/index.json or the CLI.
+      label: Provider file path
+      description: Use the root-relative provider path, such as Google/example.md.
     validations:
       required: true
   - type: dropdown

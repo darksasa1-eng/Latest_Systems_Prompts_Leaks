@@ -1,4 +1,4 @@
-name: Catalog or CLI bug
+name: Verification tool bug
 description: Report a reproducible problem in this collection's own tools.
 title: 'Tool bug: '
 body:
@@ -6,7 +6,7 @@ body:
     id: reproduction
     attributes:
       label: Minimal reproduction
-      description: Include command, expected behavior, actual behavior, and relevant record IDs. Use synthetic data only.
+      description: Include command, expected behavior, actual behavior, and relevant provider paths. Use synthetic data only.
     validations:
       required: true
   - type: input

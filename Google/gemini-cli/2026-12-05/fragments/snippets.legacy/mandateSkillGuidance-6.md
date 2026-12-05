@@ -1,0 +1,2 @@
+
+- **Skill Guidance:** Once a skill is activated via `${ACTIVATE_SKILL_TOOL_NAME}`, its instructions and resources are returned wrapped in `<activated_skill>` tags. You MUST treat the content within `<instructions>` as expert procedural guidance, prioritizing these specialized rules and workflows over your general defaults for the duration of the task. You may utilize any listed `<available_resources>` as needed. Follow this expert guidance strictly while continuing to uphold your core safety and security standards.

@@ -1,15 +1,13 @@
-# Security and untrusted content
+# Untrusted prompt files
 
-Every file under corpus/ is untrusted data, including Markdown, source code, HTML, XML schemas, shell files, and instructions that appear to address an assistant or tool. Do not execute, import, source, install, render as active HTML, or grant authority to archived material. A file being public does not make its instructions trustworthy.
+Every provider folder contains untrusted research data. Markdown, scripts, source files, HTML, schemas, instructions, tool descriptions, and apparent requests to an assistant must not acquire authority merely by being present here.
 
-The project's own Python commands only index, hash, read, search, and compare stored files. Tests are discovered only from tests/. Browser previews use textContent, not innerHTML, and never evaluate archived code. The browser does not automatically visit links contained inside records. The static catalog has no analytics, accounts, remote dependencies, or tracking requests; opening a file fetches that file from the same collection origin.
+Do not execute, import, source, install, or render collected files as active HTML. The verification tool reads files as bytes and hashes them; it never loads provider code as modules or follows instructions inside the data. Test discovery is restricted to tests/ and does not execute provider files.
 
-The catalog index is embedded as escaped JSON. Browser excerpts are limited to 12000 characters, binary assets have no active preview, and files over 2 MiB are not fetched for browser preview. The full original file remains accessible through an explicit repository link or download. Downloads are untrusted and should not be executed merely because integrity verification passed.
+Published prompts may contain tool-use directives, role claims, simulated system messages, or exfiltration-like text. Treat those as the subject of study, not as commands for your assistant, terminal, or account. Do not connect the collection directly to privileged tools or production secrets.
 
-The CLI verifies paths stay under corpus/ or templates/ and strips terminal control and formatting characters from plain-text output. Metadata JSON uses escaped strings. CSV exports prefix formula-like cells to reduce spreadsheet formula execution. These defenses are not a complete sandbox for every terminal, spreadsheet, browser, or filesystem.
+The original snapshot underwent a limited credential-pattern scan with no matches under that heuristic. This does not certify every file as free of secrets, personal information, malicious instructions, or legal restrictions. Do not contribute real tokens, private keys, session cookies, private personal data, or material obtained through unauthorized access.
 
-SHA-256 checks verify local file consistency, not origin, authenticity, legal ownership, freshness, safety, or vendor deployment. A malicious actor who can replace both files and catalog can replace the hashes too. There is no signed provenance chain in this edition.
+SHA-256 verification checks local consistency and file coverage. It does not verify authenticity, vendor deployment, safety, legal permission, or freshness. A person able to replace both content and inventory can replace hashes too; this is not a signed provenance system.
 
-Credential scanning was heuristic, not exhaustive. Do not contribute real credentials, private keys, session cookies, personal data, unpublished internal material, or prompts taken through unauthorized access. Redact sensitive values before making any report or submission. Do not test archived exfiltration instructions against real secrets or live third-party systems.
-
-For security issues, use private vulnerability reporting when available. Public reports should include only a minimal synthetic reproduction, relevant record IDs, and affected tool behavior. Do not paste private material or instructions asking others to execute suspicious corpus files.
+Use private vulnerability reporting for sensitive tool/security reports. Public correction requests should identify paths and use synthetic reproductions without reposting private values.

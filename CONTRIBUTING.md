@@ -1,23 +1,19 @@
 # Contributing
 
-Contribute public material you have a reasonable basis to redistribute, or original templates you are authorized to dedicate under CC0-1.0. Do not submit private communications, working secrets, personal information, unauthorized account exports, or files whose rights are unclear without first raising a metadata-only question.
+Keep AI/provider folders at repository root. Put actual public prompt texts, prompt fragments, or licensed prompt-building source under the relevant product folder. Do not substitute newly written role templates for researched system prompts.
 
-## Classification
+Preserve existing versions and use a dated subdirectory for a new researched snapshot. A capture date is not a product release date. Do not call a public-source copy a runtime leak or independently authenticated capture without evidence.
 
-Use community-archive for unverified public copies, open-source-prompt-code for licensed public source, and original-template for newly authored reusable examples. Do not label templates as leaks or promote a public copy to vendor-authenticated status without independent evidence. Provider directories are collection labels, not endorsements.
+For new public-source material, record its pinned URL, commit, license, capture date, representation, and transformations in metadata/sources.json. Retain required licenses and notices. Follow RIGHTS.md. Never remove mandatory attribution to make copied material appear original.
 
-For licensed source, preserve notices and add a pinned source URL and license in catalog/open-source-origins.json. Follow RIGHTS.md. Do not silently replace prior versions or claim a capture date is a product release date.
+Existing public-snapshot files and their materialized internal aliases are tracked in metadata/base-inventory.json. Do not silently delete or alter those files. Deliberate rights/privacy removals must update the inventory and accompanying tests transparently.
 
-## Workflow
+Run these checks after an intended change:
 
-1. Add the record in the appropriate corpus/ or templates/ directory.
-2. Update relevant snapshot metadata and documentation if counts or collection policy change.
-3. Run python tools/catalog.py build.
-4. Run python tools/catalog.py verify.
-5. Run python -m unittest discover -s tests -v.
-6. Run npm ci, install the Playwright Chromium browser, and run npm test.
-7. Inspect the catalog, labels, asset links, and generated diff.
+```sh
+python tools/verify.py --rebuild
+python tools/verify.py
+python -m unittest discover -s tests -v
+```
 
-The inventory tests intentionally pin the initial snapshot counts. Update them deliberately with an explained import change; do not loosen them just to hide missing files. Never run imported scripts as part of build or validation. Do not add explanatory source comments, telemetry, vendored dependencies, tracking links, or generated cache folders.
-
-The initial edition is a frozen snapshot. A contribution must not imply automatic daily updates, exhaustive coverage, or universal authenticity. Prefer small reviewable batches with a clear rights and provenance rationale.
+Counts are intentionally pinned for this snapshot. Change expected totals deliberately alongside reviewed additions/removals. The build and verification steps are network-free and never execute provider code. Do not add source comments to the project's own tools, credentials, telemetry, scraped account data, generated caches, or fake leak claims.

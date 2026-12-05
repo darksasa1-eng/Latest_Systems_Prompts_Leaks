@@ -1,0 +1,1 @@
+# Team Teammate Role\n${trimmedPrompt}

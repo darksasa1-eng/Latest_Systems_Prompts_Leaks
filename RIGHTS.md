@@ -1,21 +1,19 @@
 # Rights and reuse
 
-This collection combines different classes of material. A collection-level license is not a warranty that every underlying product instruction, asset, trademark, or quotation is free of third-party rights.
+This is a provider-first file collection. Public accessibility alone does not establish authenticity, ownership, or unrestricted reuse rights.
 
-| Material | Terms and limits |
+| Material | Rights model |
 | --- | --- |
-| Original templates under templates/ | CC0-1.0, provided in LICENSE; these are authored examples, not leaked vendor prompts |
-| Original tools, browser implementation, tests, and documentation | MIT, provided in LICENSE-CODE |
-| Public community archive under corpus/public/ | Imported from a CC0-designated collection; that designation applies only to rights the affirmer could waive; underlying third-party rights may remain |
-| Published Aider prompt-code copies under corpus/open-source/Aider/ | Apache-2.0; preserve licenses/Aider-Apache-2.0.txt, source notices, and the pinned source links in catalog/open-source-origins.json |
-| Third-party names, quoted notices, source material, assets, and marks | Remain subject to their respective owners' rights; no endorsement is implied |
+| Existing public snapshot in the provider folders | Imported from a CC0-designated collection; the designation applies only to rights its affirmer could waive; underlying third-party rights can remain |
+| Aider prompt-source copies | Apache-2.0; preserve licenses/Aider-Apache-2.0.txt and pinned source records in metadata/sources.json |
+| New Cline, Roo Code, Continue, Gemini CLI, Codex, and Goose additions | Apache-2.0; preserve the corresponding licenses/PROJECT/LICENSE files, original notices, and Codex NOTICE |
+| New OpenCode additions | MIT; preserve licenses/OpenCode/LICENSE and its copyright notice |
+| This repository's own verification code, tests, documentation, and designed assets | MIT under LICENSE-CODE |
 
-Community-record catalog metadata does not include collection-origin links. Independent per-entry provenance, authorship, permission, completeness, and runtime authenticity are not established by this edition. Do not cite this catalog as proof that a vendor deployed a particular prompt.
+The root LICENSE contains the collection's CC0 designation. It is not a blanket waiver of other parties' rights. Product names and marks remain the property of their owners. No endorsement, current-deployment attestation, or exclusive authorship of the collected prompts is claimed.
 
-Some community text has collection-reference normalization. A heuristic credential scan was also applied. The current import recorded no candidate matches under that limited heuristic. Hashes fingerprint the stored local edition after transformations, not an independently authenticated original. The community snapshot is therefore not represented as a byte-for-byte forensic mirror.
+metadata/sources.json pins official public-source additions to commits and distinguishes copied source, copied text, static template literals, extracted fragments, and limited constant assembly. Fragments retain unexpanded runtime expressions where present; they are not complete runtime captures. Changes made when extracting literals or assembling local string constants are recorded there.
 
-Aider source files are preserved as text with their notices, not imported or executed by the tooling. Per-entry source URLs pin the corresponding public commit. Published source is evidence of repository content, not proof of the behavior or current instructions of any hosted product.
+Some base-snapshot files have collection-reference normalization. Their raw and stored hashes are distinguished in metadata/base-inventory.json. Internal aliases were materialized as ordinary files rather than executable links. Community records do not include collection-origin links and are not independently authenticated. Hashes identify this stored edition, not a vendor-signed original.
 
-If you believe a record contains protected, confidential, personal, or improperly licensed material, open a minimal metadata-only issue identifying its catalog ID and the requested correction or removal. Do not repost the disputed content or sensitive values in an issue. Maintainers should review credible reports promptly and may remove disputed content while assessing rights.
-
-No claim is made that all material is authentic, current, complete, vendor-approved, legally cleared for every use, or suitable for production. Use the license and provenance information relevant to each record and obtain independent advice where necessary.
+For rights concerns, identify the affected repository path in a metadata-only report and explain the requested correction or removal. Do not repost sensitive or disputed text in the report. Maintainers may remove disputed material while assessing credible reports.

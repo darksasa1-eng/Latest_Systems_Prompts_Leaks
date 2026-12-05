@@ -1,6 +1,4 @@
-* text=auto
-corpus/** -text
-catalog/index.csv -text
+* -text
 *.gif binary
 *.png binary
 *.woff2 binary

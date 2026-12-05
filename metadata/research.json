@@ -1,0 +1,65 @@
+[
+  {
+    "project": "Cline",
+    "repository": "https://github.com/cline/cline",
+    "commit": "fa6a3452b84b64cf6b04c59aebdb42f1386c540a",
+    "captured_on": "2026-12-05",
+    "added_files": 8,
+    "license": "Apache-2.0",
+    "destination": "Cline/2026-12-05"
+  },
+  {
+    "project": "RooCode",
+    "repository": "https://github.com/RooCodeInc/Roo-Code",
+    "commit": "b867ec9145750d0ae1ff7f02d35406e9bf2a0b16",
+    "captured_on": "2026-12-05",
+    "added_files": 19,
+    "license": "Apache-2.0",
+    "destination": "RooCode/2026-12-05"
+  },
+  {
+    "project": "OpenCode",
+    "repository": "https://github.com/anomalyco/opencode",
+    "commit": "3809c867fe88a22d8589b3d2a755f7f470db6f64",
+    "captured_on": "2026-12-05",
+    "added_files": 7,
+    "license": "MIT",
+    "destination": "OpenCode/2026-12-05"
+  },
+  {
+    "project": "Continue",
+    "repository": "https://github.com/continuedev/continue",
+    "commit": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "captured_on": "2026-12-05",
+    "added_files": 5,
+    "license": "Apache-2.0",
+    "destination": "Continue/2026-12-05"
+  },
+  {
+    "project": "GeminiCLI",
+    "repository": "https://github.com/google-gemini/gemini-cli",
+    "commit": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+    "captured_on": "2026-12-05",
+    "added_files": 37,
+    "license": "Apache-2.0",
+    "destination": "Google/gemini-cli/2026-12-05"
+  },
+  {
+    "project": "Codex",
+    "repository": "https://github.com/openai/codex",
+    "commit": "e6944d088c925336f95bab7e9903c26674d58969",
+    "captured_on": "2026-12-05",
+    "added_files": 23,
+    "license": "Apache-2.0",
+    "destination": "OpenAI/codex/2026-12-05"
+  },
+  {
+    "project": "Goose",
+    "repository": "https://github.com/block/goose",
+    "commit": "fa09753f35bfbfc42686c79b2f7e59268ceb9e56",
+    "captured_on": "2026-12-05",
+    "added_files": 7,
+    "license": "Apache-2.0",
+    "destination": "Goose/2026-12-05"
+  }
+]

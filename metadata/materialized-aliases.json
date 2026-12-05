@@ -1,0 +1,158 @@
+[
+  {
+    "path": "Meta/muse-agent/skills/artifacts/testing/SKILL.md",
+    "target": "Meta/muse-agent/skills/artifacts/references/verification.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/CONNECTOR.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/CONNECTOR.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/connector.yaml",
+    "target": "Meta/muse-agent/skills/facebook-cli/connector.yaml"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/manifest.yaml",
+    "target": "Meta/muse-agent/skills/facebook-cli/manifest.yaml"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/events.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/events.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/feed.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/feed.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/friends.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/friends.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/groups.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/groups.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/marketplace-buying.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/marketplace-buying.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/marketplace-selling.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/marketplace-selling.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/marketplace.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/marketplace.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/pages-insights.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/pages-insights.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/pages-publishing.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/pages-publishing.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/pages.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/pages.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/profile.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/profile.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/reactions.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/reactions.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/reading-comments.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/reading-comments.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/reading-posts.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/reading-posts.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/reading-timeline.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/reading-timeline.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/saved.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/saved.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/shopping-links.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/shopping-links.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/story.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/story.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/writing-comments.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/writing-comments.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/facebook/references/writing-posts.md",
+    "target": "Meta/muse-agent/skills/facebook-cli/references/writing-posts.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/meta-threads/CONNECTOR.md",
+    "target": "Meta/muse-agent/skills/threads/CONNECTOR.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/meta-threads/connector.yaml",
+    "target": "Meta/muse-agent/skills/threads/connector.yaml"
+  },
+  {
+    "path": "Meta/muse-agent/skills/meta-threads/manifest.yaml",
+    "target": "Meta/muse-agent/skills/threads/manifest.yaml"
+  },
+  {
+    "path": "Meta/muse-agent/skills/meta-threads/references/read-commands.md",
+    "target": "Meta/muse-agent/skills/threads/references/read-commands.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/SKILL.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/SKILL.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/references/podcast_preferred_voices.json",
+    "target": "Meta/muse-agent/skills/generate_podcast/references/podcast_preferred_voices.json"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/references/production.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/references/production.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/references/publishing.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/references/publishing.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/references/save-to-spotify.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/references/save-to-spotify.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/references/script.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/references/script.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/save-to-spotify/vendor/save-to-spotify/README.md",
+    "target": "Meta/muse-agent/skills/generate_podcast/save-to-spotify/vendor/save-to-spotify/README.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/podcast/skill.yaml",
+    "target": "Meta/muse-agent/skills/generate_podcast/skill.yaml"
+  },
+  {
+    "path": "Meta/muse-agent/skills/voice-calls/README.md",
+    "target": "Meta/muse-agent/skills/voice-selector/README.md"
+  },
+  {
+    "path": "Meta/muse-agent/skills/voice-calls/voice_quality_audit_20261027.json",
+    "target": "Meta/muse-agent/skills/voice-selector/voice_quality_audit_20261027.json"
+  },
+  {
+    "path": "Meta/muse-agent/skills/voice-calls/voice_source.json",
+    "target": "Meta/muse-agent/skills/voice-selector/voice_source.json"
+  }
+]
