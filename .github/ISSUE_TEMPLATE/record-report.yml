@@ -1,0 +1,38 @@
+name: Record correction or removal
+description: Report inaccurate metadata, provenance, rights, or a removal request without reposting sensitive content.
+title: 'Record review: '
+labels: []
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Catalog record ID
+      description: Use the ID from catalog/index.json or the CLI.
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Review reason
+      options:
+        - Incorrect classification or metadata
+        - Rights or permission concern
+        - Removal request
+        - Possible sensitive material
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Metadata-only explanation
+      description: Explain the issue and requested action. Do not paste credentials, personal information, confidential text, or the disputed material itself.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safe reporting
+      options:
+        - label: This report contains no working secrets, private personal data, or confidential prompt text.
+          required: true

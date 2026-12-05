@@ -1,0 +1,13 @@
+{
+  "name": "latest-systems-prompts-leaks-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Development-only browser verification for a read-only public prompt research archive",
+  "scripts": {
+    "test": "node tests/browser.cjs",
+    "capture": "node tools/capture.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

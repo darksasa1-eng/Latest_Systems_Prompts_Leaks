@@ -1,0 +1,18 @@
+name: Catalog or CLI bug
+description: Report a reproducible problem in this collection's own tools.
+title: 'Tool bug: '
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include command, expected behavior, actual behavior, and relevant record IDs. Use synthetic data only.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python or browser version, and repository commit.
+    validations:
+      required: true

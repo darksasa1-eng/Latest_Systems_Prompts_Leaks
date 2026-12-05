@@ -1,0 +1,121 @@
+{
+  "corpus/open-source/Aider/architect_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/architect_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/ask_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/ask_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/base_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/base_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/context_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/context_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editblock_fenced_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editblock_fenced_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editblock_func_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editblock_func_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editblock_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editblock_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editor_diff_fenced_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editor_diff_fenced_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editor_editblock_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editor_editblock_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/editor_whole_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/editor_whole_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/help_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/help_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/patch_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/patch_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/single_wholefile_func_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/single_wholefile_func_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/udiff_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/udiff_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/udiff_simple_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/udiff_simple_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/wholefile_func_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/wholefile_func_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  },
+  "corpus/open-source/Aider/wholefile_prompts.py.txt": {
+    "url": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/coders/wholefile_prompts.py",
+    "license": "Apache-2.0",
+    "classification": "open-source-prompt-code",
+    "authenticity": "public-source-not-runtime-attestation",
+    "captured_on": "2026-12-05"
+  }
+}
