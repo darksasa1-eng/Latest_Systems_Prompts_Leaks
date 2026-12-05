@@ -18,7 +18,7 @@
 
 <a href="https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks/actions/workflows/tests.yml"><img src="https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks/actions/workflows/tests.yml/badge.svg" alt="Prompt-file integrity checks" /></a>
 &nbsp;
-<a href="CHANGELOG.md">Edition 0.4.0 · prepared locally</a>
+<a href="CHANGELOG.md">Edition 0.4.0</a>
 &nbsp; · &nbsp;
 <a href="CHANGELOG.md">Changelog</a>
 &nbsp; · &nbsp;
