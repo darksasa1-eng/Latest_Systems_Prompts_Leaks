@@ -37,7 +37,7 @@ def build():
     research = json.loads((ROOT / 'metadata/research.json').read_text())
     counts = Counter(x['path'].split('/')[0] for x in entries)
     hashes = Counter(x['sha256'] for x in entries)
-    summary = {'captured_on': '2026-12-05', 'provider_folders': len(providers()), 'files': len(entries), 'bytes': sum(x['bytes'] for x in entries), 'base_snapshot_files': 2325, 'existing_attributed_files': 17, 'new_researched_files': sum(x['added_files'] for x in research), 'new_research_projects': len(research), 'new_research_representations': dict(sorted(Counter(x['representation'] for p, x in sources.items() if '/2026-12-05/' in p).items())), 'provider_counts': dict(sorted(counts.items())), 'identical_byte_duplicate_groups': sum(x > 1 for x in hashes.values())}
+    summary = {'captured_on': '2026-12-05', 'provider_folders': len(providers()), 'files': len(entries), 'bytes': sum(x['bytes'] for x in entries), 'base_snapshot_files': 2325, 'existing_attributed_files': 17, 'new_researched_files': sum(x['added_files'] for x in research), 'new_research_projects': len(research), 'community_authored_files': len(json.loads((ROOT / 'metadata/community-prompts.json').read_text())['records']), 'new_research_representations': dict(sorted(Counter(x['representation'] for p, x in sources.items() if '/2026-12-05/' in p).items())), 'provider_counts': dict(sorted(counts.items())), 'identical_byte_duplicate_groups': sum(x > 1 for x in hashes.values())}
     (ROOT / 'metadata/inventory.json').write_text(json.dumps({'version': 2, 'files': entries}, indent=2) + '\n')
     (ROOT / 'metadata/stats.json').write_text(json.dumps(summary, indent=2) + '\n')
     return summary
@@ -57,7 +57,7 @@ def verify():
     for path, info in sources.items():
         if path not in known or not info['url'].startswith('https://github.com/') or info['source_commit'] not in info['url']:
             raise ValueError('invalid attributed source metadata')
-        if info['classification'] not in {'published-open-source', 'open-source-prompt-code'}:
+        if info['classification'] not in {'published-open-source', 'open-source-prompt-code', 'published-source-available'}:
             raise ValueError('invalid source classification')
     return len(known)
 

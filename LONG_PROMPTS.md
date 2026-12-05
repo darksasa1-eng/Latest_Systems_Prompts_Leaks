@@ -36,3 +36,13 @@ All eighteen new files are public prompt texts or extracted prompt sections—no
 All new source projects in this batch use MIT licensing. Required license/copyright notices are preserved under licenses/. One additional candidate project used a more restrictive source-available license and was not imported. Public-source text is not proof of current product behavior, access to private accounts, or a guarantee that a prompt is genuine in every deployment.
 
 See [RESEARCH.md](RESEARCH.md), [metadata/sources.json](metadata/sources.json), and [metadata/long-form.json](metadata/long-form.json) for pinned commits, source symbols, capture dates, representation, transformations, and exact lengths.
+
+## Edition 0.4.0: additional public long reads
+
+| Provider | File | Characters | Representation |
+| --- | --- | ---: | --- |
+| Anthropic | [Research lead](Anthropic/Public-Source/2026-12-05/research-lead-agent.md) | 23,080 | Verbatim official cookbook agent prompt |
+| Anthropic | [Research subagent](Anthropic/Public-Source/2026-12-05/research-subagent.md) | 9,101 | Verbatim official cookbook agent prompt |
+| Anthropic | [Coding session](Anthropic/Public-Source/2026-12-05/autonomous-coding-session.md) | 5,571 | Verbatim official quickstart session instructions, not a universal system prompt |
+
+The public long-form shelf now has twelve records. Four additional **community-authored**, not vendor-official, custom system prompts each exceed 11,000 characters; these are counted separately and linked in [the focused Meta/Anthropic guide](docs/meta-anthropic.md). No model performance has been measured. The public Meta classifier templates are 3,809 and 4,329 characters, below this shelf's threshold.

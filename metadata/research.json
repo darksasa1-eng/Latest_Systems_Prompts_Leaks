@@ -117,5 +117,32 @@
     "license": "MIT",
     "destination": "OpenDeepResearch/2026-12-05",
     "edition": "0.3.0"
+  },
+  {
+    "project": "AnthropicCookbook",
+    "repository": "https://github.com/anthropics/anthropic-cookbook",
+    "commit": "8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+    "captured_on": "2026-12-05",
+    "added_files": 2,
+    "license": "MIT",
+    "destination": "Anthropic/Public-Source/2026-12-05"
+  },
+  {
+    "project": "AnthropicQuickstarts",
+    "repository": "https://github.com/anthropics/anthropic-quickstarts",
+    "commit": "4a4224bdf0e9cfb3332167b69c90457403813625",
+    "captured_on": "2026-12-05",
+    "added_files": 1,
+    "license": "MIT",
+    "destination": "Anthropic/Public-Source/2026-12-05"
+  },
+  {
+    "project": "MetaLlamaCookbook",
+    "repository": "https://github.com/meta-llama/llama-cookbook",
+    "commit": "2f22a9eb030f92d0e99227e57e9a1123af1f9532",
+    "captured_on": "2026-12-05",
+    "added_files": 2,
+    "license": "Llama-2-Community (file-specific); repository MIT",
+    "destination": "Meta/Public-Source/2026-12-05"
   }
 ]

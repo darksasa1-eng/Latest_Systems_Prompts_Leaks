@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/assets'
 OUT.mkdir(parents=True, exist_ok=True)
 STATS = json.loads((ROOT / 'metadata/stats.json').read_text())
+EDITION = json.loads((ROOT / 'metadata/edition.json').read_text())
 LONG = json.loads((ROOT / 'metadata/long-form.json').read_text())['records']
 SOURCES = json.loads((ROOT / 'metadata/sources.json').read_text())
 BG, PANEL, LINE = '#0b1014', '#141d24', '#2a3742'
@@ -42,7 +43,7 @@ for step in range(32):
     d.rounded_rectangle((48, 38, 57, 63), radius=2, fill=GREEN)
     d.rounded_rectangle((63, 45, 72, 63), radius=2, fill=LILAC)
     caps(d, 91, 44, 'LATEST SYSTEMS PROMPTS LEAKS', WHITE, 13)
-    caps(d, 1301, 44, 'EDITION / 0.3.0', GREEN, 12)
+    caps(d, 1301, 44, 'EDITION / '+EDITION['version'], GREEN, 12)
     d.text((46, 128), 'Read the layer', font=font(78, 'bold'), fill=WHITE)
     d.text((46, 226), 'behind the answer.', font=font(78, 'bold'), fill=GREEN)
     d.text((53, 350), 'System prompts. Agent workflows.', font=font(24), fill='#b3c1c7')
@@ -59,7 +60,7 @@ for step in range(32):
             x = 1098+int((step%8)/7*414)
             d.line((1098, y+57, x, y+57), fill=GREEN, width=2)
     d.line((52, 492, 1537, 492), fill=LINE, width=1)
-    stats = [('28', 'PROVIDER FOLDERS'), ('2,466', 'STORED FILES'), ('124', 'RESEARCHED ADDITIONS'), ('9', 'LONG-FORM SELECTIONS')]
+    stats = [(str(STATS['provider_folders']), 'PROVIDER FOLDERS'), (f"{STATS['files']:,}", 'STORED FILES'), (str(STATS['new_researched_files']), 'PUBLIC-SOURCE ADDITIONS'), (str(len(LONG)), 'PUBLIC LONG-FORM SELECTIONS')]
     for n, (value, label) in enumerate(stats):
         x=54+n*383
         d.text((x, 521), value, font=font(41, 'mono'), fill=WHITE if n!=3 else LILAC)
@@ -152,7 +153,7 @@ for command in commands:
 save('checks.gif',frames,[3200,3200])
 
 svg='<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="42" viewBox="0 0 1080 42"><rect width="1080" height="42" rx="8" fill="#141d24"/>'
-for x,label,value in [(20,'PROVIDERS','28'),(270,'FILES','2,466'),(492,'RESEARCHED','124'),(790,'LONG READS','9')]:
+for x,label,value in [(20,'PROVIDERS',str(STATS['provider_folders'])),(270,'FILES',f"{STATS['files']:,}"),(492,'RESEARCHED',str(STATS['new_researched_files'])),(790,'LONG READS',str(len(LONG)))]:
     svg+=f'<text x="{x}" y="26" font-family="monospace" font-size="13" fill="#91a2aa">{label}</text><text x="{x+len(label)*9+18}" y="26" font-family="monospace" font-size="15" fill="#d0ff91">{value}</text>'
 svg+='</svg>'
 (OUT/'collection-badges.svg').write_text(svg+'\n')

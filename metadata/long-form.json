@@ -1,6 +1,6 @@
 {
   "minimum_characters": 5000,
-  "edition": "0.3.0",
+  "edition": "0.4.0",
   "records": [
     {
       "path": "BrowserUse/2026-12-05/release-0.7.12/system_prompt.md",
@@ -165,6 +165,60 @@
       "source_line": 105,
       "transformation": "static-python-string-extraction-no-execution",
       "has_interpolation": true
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/research-lead-agent.md",
+      "url": "https://github.com/anthropics/anthropic-cookbook/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/prompts/research_lead_agent.md",
+      "license": "MIT",
+      "classification": "published-open-source",
+      "authenticity": "public-source-not-runtime-attestation",
+      "captured_on": "2026-12-05",
+      "representation": "verbatim-prompt-text",
+      "provider": "Anthropic",
+      "source_commit": "8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+      "edition": "0.4.0",
+      "characters": 23080,
+      "words": 3488,
+      "lines": 155,
+      "source_symbol": "whole-file",
+      "usage_notes": "Official repository example, not an attestation of the Claude app system prompt or any current deployment. Requires the original agent harness and tool definitions.",
+      "upstream_file_sha256": "cc3165be0721fa26b92800027ac035c2db792d3a22f4bdd3577424559067d29e"
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/research-subagent.md",
+      "url": "https://github.com/anthropics/anthropic-cookbook/blob/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/patterns/agents/prompts/research_subagent.md",
+      "license": "MIT",
+      "classification": "published-open-source",
+      "authenticity": "public-source-not-runtime-attestation",
+      "captured_on": "2026-12-05",
+      "representation": "verbatim-prompt-text",
+      "provider": "Anthropic",
+      "source_commit": "8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+      "edition": "0.4.0",
+      "characters": 9101,
+      "words": 1427,
+      "lines": 48,
+      "source_symbol": "whole-file",
+      "usage_notes": "Official repository example, not an attestation of the Claude app system prompt or any current deployment. Requires the original agent harness and tool definitions.",
+      "upstream_file_sha256": "34c18034905aa9c0128f340de7c189e1da98b5bfa1c1df0233612ee6af72cf35"
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/autonomous-coding-session.md",
+      "url": "https://github.com/anthropics/anthropic-quickstarts/blob/4a4224bdf0e9cfb3332167b69c90457403813625/autonomous-coding/prompts/coding_prompt.md",
+      "license": "MIT",
+      "classification": "published-open-source",
+      "authenticity": "public-source-not-runtime-attestation",
+      "captured_on": "2026-12-05",
+      "representation": "verbatim-prompt-text",
+      "provider": "Anthropic",
+      "source_commit": "4a4224bdf0e9cfb3332167b69c90457403813625",
+      "edition": "0.4.0",
+      "characters": 5571,
+      "words": 874,
+      "lines": 197,
+      "source_symbol": "whole-file",
+      "usage_notes": "Verbatim coding-session task instructions from the official quickstart; the original harness loads these as a session/user prompt. Not the internal Claude application system prompt. Requires original sandbox, tools and project state.",
+      "upstream_file_sha256": "6f1fe5ef3c81a9aed7478ce0c51d8fd067f8c6b90183c5f921610fa4b35dfedc"
     }
   ]
 }

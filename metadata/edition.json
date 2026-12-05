@@ -1,10 +1,14 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "captured_on": "2026-12-05",
-  "added_files": 18,
-  "added_projects": 5,
-  "source_revisions": 6,
-  "long_form_files": 9,
+  "added_files": 5,
+  "added_projects": 3,
+  "community_authored_files": 4,
+  "total_added_prompt_files": 9,
+  "source_revisions": 3,
+  "long_form_files": 12,
+  "new_public_long_form_files": 3,
+  "community_long_form_files": 4,
   "long_form_threshold_characters": 5000,
   "historical_release_files": 2
 }

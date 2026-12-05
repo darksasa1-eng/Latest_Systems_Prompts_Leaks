@@ -8,7 +8,7 @@
 
 **Latest_Systems_Prompts_Leaks** is a folder-first collection of public system-prompt copies, agent workflows, and source-pinned open-source prompt research. Browse Claude/Anthropic, ChatGPT/OpenAI, Gemini/Google, Cursor, and the agents building on them—without installing an app.
 
-<img src="docs/assets/collection-badges.svg" alt="28 provider folders, 2466 stored files, 124 researched additions, 9 long-form selections" width="750" />
+<img src="docs/assets/collection-badges.svg" alt="28 provider folders, 2475 stored files, 129 researched additions, 12 public long-form selections" width="750" />
 
 <br /><br />
 
@@ -18,7 +18,7 @@
 
 <a href="https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks/actions/workflows/tests.yml"><img src="https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks/actions/workflows/tests.yml/badge.svg" alt="Prompt-file integrity checks" /></a>
 &nbsp;
-<a href="https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks/releases/tag/v0.3.0">Edition 0.3.0</a>
+<a href="CHANGELOG.md">Edition 0.4.0 · prepared locally</a>
 &nbsp; · &nbsp;
 <a href="CHANGELOG.md">Changelog</a>
 &nbsp; · &nbsp;
@@ -31,6 +31,21 @@
 > **An archive, not an authenticity certificate.** Public copies can be incomplete, edited, or outdated. Counts include supporting files, not only complete system prompts. Capture date: **2026-12-05**. “Latest” is the collection name—not a guarantee of the latest deployed instructions.
 
 <br />
+
+## New: Meta and Anthropic, clearly separated
+
+**Five official-repository public examples and four original long custom prompts** now live directly inside the existing provider folders. The custom prompts are each over **11,000 characters**; they are community-authored, not claimed vendor system prompts. No live model inference has been performed.
+
+| Family | Public-source examples | Original custom system prompts |
+| --- | --- | --- |
+| **Anthropic / Claude** | [Research lead: 23,080 characters](Anthropic/Public-Source/2026-12-05/research-lead-agent.md), [research subagent](Anthropic/Public-Source/2026-12-05/research-subagent.md), [coding-session instructions](Anthropic/Public-Source/2026-12-05/autonomous-coding-session.md) | [Grounded research](Anthropic/Community-Authored/2026-12-05/claude-grounded-research-system.txt), [software engineering](Anthropic/Community-Authored/2026-12-05/claude-software-engineering-system.txt) |
+| **Meta / Llama** | [Llama Guard 1 full-policy template](Meta/Public-Source/2026-12-05/llama-guard-1-full-policy.template.txt), [Llama Guard 3 full-policy template](Meta/Public-Source/2026-12-05/llama-guard-3-full-policy.template.txt) | [Grounded analysis](Meta/Community-Authored/2026-12-05/llama-grounded-analysis-system.txt), [tool operator](Meta/Community-Authored/2026-12-05/llama-tool-operator-system.txt) |
+
+The Meta source templates are version-specific safety classifiers, not general assistant system prompts, and retain their **file-specific Llama 2 Community License**. They are not padded to meet a length target. Anthropic examples need their original harness; the coding file is a session prompt rather than a hidden Claude application prompt.
+
+[**Read the usage guide, exact lengths, licensing and evaluation status**](docs/meta-anthropic.md) · [Community metadata](metadata/community-prompts.json) · [16 unexecuted evaluation scenarios](metadata/community-evaluation-cases.json)
+
+The collection now contains **129 researched public additions across fifteen projects, plus 4 separately labeled community-authored prompts**. Static checks and a dry-run request builder are included; “working” is not asserted without an actual model/harness evaluation.
 
 ## Choose your starting point
 
@@ -50,7 +65,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>03 &nbsp; Long-form reading</h3>
-<p>Nine source-pinned selections of at least 5000 characters. Exact lengths, representation, and historical-version labels are included.</p>
+<p>Twelve public source-pinned selections of at least 5000 characters. Exact lengths, representation, and historical-version labels are included.</p>
 <p><a href="LONG_PROMPTS.md"><b>Open the long-form shelf →</b></a></p>
 </td>
 <td width="50%" valign="top">
@@ -89,7 +104,7 @@ Edition **0.3.0** adds **18 real public prompt texts and sections** from **five 
 
 ### Versioned references, honestly labeled
 
-The two longest additions are from **Browser Use release 0.7.12**. They are useful historical references—not disguised as current deployed prompts.
+The two longest additions in edition 0.3.0 are from **Browser Use release 0.7.12**. They are useful historical references—not disguised as current deployed prompts.
 
 | Historical prompt | Characters | Words | Open |
 | --- | ---: | ---: | --- |
@@ -116,7 +131,7 @@ A useful prompt collection should tell you what a file is—not just give it an 
 | **Prompt section / template** | A fragment or template that can need runtime composition, context, or variables |
 | **Prompt-building source** | Inert source copies retained from earlier research batches; not a complete session prompt |
 
-The collection now includes **124 researched additions across twelve public projects**. Each attributed file has a pinned source, capture date, representation, and license. Original source notices remain intact.
+The collection now includes **129 researched additions across fifteen public/source-available projects**. Each attributed file has a pinned source, capture date, representation, and license. Original source notices remain intact.
 
 The newest batch covers:
 
@@ -141,7 +156,7 @@ The earlier researched additions remain available: [Cline](Cline/), [Roo Code](R
 | Provider / product | Stored files | Browse | Provider / product | Stored files | Browse |
 | --- | ---: | --- | --- | ---: | --- |
 | **Aider** | 17 | [Open](Aider/) | **Microsoft** | 5 | [Open](Microsoft/) |
-| **Anthropic** | 827 | [Open](Anthropic/) | **MiniMax** | 2 | [Open](MiniMax/) |
+| **Anthropic** | 832 | [Open](Anthropic/) | **MiniMax** | 2 | [Open](MiniMax/) |
 | **BrowserUse** | 3 | [Open](BrowserUse/) | **Misc** | 27 | [Open](Misc/) |
 | **Cline** | 8 | [Open](Cline/) | **Mistral** | 2 | [Open](Mistral/) |
 | **Continue** | 5 | [Open](Continue/) | **Notion** | 1 | [Open](Notion/) |
@@ -153,7 +168,7 @@ The earlier researched additions remain available: [Cline](Cline/), [Roo Code](R
 | **Google** | 122 | [Open](Google/) | **Pi** | 1 | [Open](Pi/) |
 | **Goose** | 7 | [Open](Goose/) | **Qwen** | 3 | [Open](Qwen/) |
 | **Kimi** | 2 | [Open](Kimi/) | **RooCode** | 19 | [Open](RooCode/) |
-| **Meta** | 747 | [Open](Meta/) | **xAI** | 76 | [Open](xAI/) |
+| **Meta** | 751 | [Open](Meta/) | **xAI** | 76 | [Open](xAI/) |
 
 Files are not the same as unique complete prompts. Counts include supporting code, schemas, references, assets, historical material, and deliberately preserved aliases.
 
@@ -220,7 +235,7 @@ python tools/verify.py
 python -m unittest discover -s tests -v
 ```
 
-Python 3.10+ is needed only for verification. The tool checks all **2,466 provider files**, their sizes and SHA-256 hashes, base-snapshot coverage, provider layout, aliases, and pinned source metadata. Tests do not import or execute provider code.
+Python 3.10+ is needed only for verification. The tool checks all **2,475 provider files**, their sizes and SHA-256 hashes, base-snapshot coverage, provider layout, aliases, and pinned source metadata. Tests do not import or execute provider code.
 
 | Artifact | What it gives you |
 | --- | --- |

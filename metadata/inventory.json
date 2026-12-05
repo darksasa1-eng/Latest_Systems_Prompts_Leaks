@@ -87,6 +87,31 @@
       "sha256": "72ad268a25b498d0daeab2d32ba8cdf8b896947f426c6225a7a8fc67ce1e7a42"
     },
     {
+      "path": "Anthropic/Community-Authored/2026-12-05/claude-grounded-research-system.txt",
+      "bytes": 11275,
+      "sha256": "19d9ad4b856961dfd51ef8914777a479c4109b153c94e02e9f6987138bfbc7d0"
+    },
+    {
+      "path": "Anthropic/Community-Authored/2026-12-05/claude-software-engineering-system.txt",
+      "bytes": 11664,
+      "sha256": "9c27225a69b2a305f4474feed2b427617dee3dcd3e82f3624bdae1f7598d17ed"
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/autonomous-coding-session.md",
+      "bytes": 5571,
+      "sha256": "6f1fe5ef3c81a9aed7478ce0c51d8fd067f8c6b90183c5f921610fa4b35dfedc"
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/research-lead-agent.md",
+      "bytes": 23102,
+      "sha256": "cc3165be0721fa26b92800027ac035c2db792d3a22f4bdd3577424559067d29e"
+    },
+    {
+      "path": "Anthropic/Public-Source/2026-12-05/research-subagent.md",
+      "bytes": 9109,
+      "sha256": "34c18034905aa9c0128f340de7c189e1da98b5bfa1c1df0233612ee6af72cf35"
+    },
+    {
       "path": "Anthropic/anthropic-interviewer.md",
       "bytes": 11711,
       "sha256": "103fdb2df02e6c56ada30f6d25d1f9e18d44bc4d7b3077b044ef61627980f6bc"
@@ -5490,6 +5515,26 @@
       "path": "Kimi/kimi-3.md",
       "bytes": 36008,
       "sha256": "ad1cc66f2577e1767aeca45da439e55cc0c9119ccbbe4747fa4e9efdf401f961"
+    },
+    {
+      "path": "Meta/Community-Authored/2026-12-05/llama-grounded-analysis-system.txt",
+      "bytes": 11442,
+      "sha256": "281a757bb303d0fb3f64cef8eb0aa774edf07e38e268028c07e9894ca19352fa"
+    },
+    {
+      "path": "Meta/Community-Authored/2026-12-05/llama-tool-operator-system.txt",
+      "bytes": 11818,
+      "sha256": "ccd97be9e86e8656292e83040583ea47bff008afbaa779b11f415042829905a7"
+    },
+    {
+      "path": "Meta/Public-Source/2026-12-05/llama-guard-1-full-policy.template.txt",
+      "bytes": 3809,
+      "sha256": "b88dc291aaef4728a74fc7282e2c3af67140658cd8aeaaceaedb2197b4965bcf"
+    },
+    {
+      "path": "Meta/Public-Source/2026-12-05/llama-guard-3-full-policy.template.txt",
+      "bytes": 4329,
+      "sha256": "285946761eda4c3811f505facabd18e835f6b6054f51e7baa53eebc90634e530"
     },
     {
       "path": "Meta/muse-agent/AGENTS.md",

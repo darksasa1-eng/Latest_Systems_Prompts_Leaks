@@ -13,7 +13,7 @@ spec.loader.exec_module(verify)
 
 class CollectionTests(unittest.TestCase):
     def test_full_integrity_and_base_coverage(self):
-        self.assertEqual(verify.verify(), 2466)
+        self.assertEqual(verify.verify(), 2475)
 
     def test_root_provider_folders(self):
         names = verify.providers()
@@ -40,16 +40,16 @@ class CollectionTests(unittest.TestCase):
             self.assertTrue(path.is_file())
             self.assertFalse(path.is_symlink())
 
-    def test_twelve_researched_projects(self):
+    def test_fifteen_researched_projects(self):
         projects = json.loads((ROOT / 'metadata/research.json').read_text())
-        self.assertEqual(len(projects), 12)
-        self.assertEqual(sum(x['added_files'] for x in projects), 124)
-        self.assertEqual({x['project'] for x in projects}, {'Cline', 'RooCode', 'OpenCode', 'Continue', 'GeminiCLI', 'Codex', 'Goose', 'BrowserUse', 'OpenHands', 'DeepAgents', 'DeerFlow', 'OpenDeepResearch'})
+        self.assertEqual(len(projects), 15)
+        self.assertEqual(sum(x['added_files'] for x in projects), 129)
+        self.assertEqual({x['project'] for x in projects}, {'Cline', 'RooCode', 'OpenCode', 'Continue', 'GeminiCLI', 'Codex', 'Goose', 'BrowserUse', 'OpenHands', 'DeepAgents', 'DeerFlow', 'OpenDeepResearch', 'AnthropicCookbook', 'AnthropicQuickstarts', 'MetaLlamaCookbook'})
 
     def test_new_sources_pinned_and_classified(self):
         records = json.loads((ROOT / 'metadata/sources.json').read_text())
         new = {p: v for p, v in records.items() if '/2026-12-05/' in p}
-        self.assertEqual(len(new), 124)
+        self.assertEqual(len(new), 129)
         for path, info in new.items():
             self.assertEqual(len(info['source_commit']), 40)
             self.assertIn('/blob/' + info['source_commit'] + '/', info['url'])
@@ -58,7 +58,7 @@ class CollectionTests(unittest.TestCase):
 
     def test_complete_texts_separated_from_fragments(self):
         records = json.loads((ROOT / 'metadata/sources.json').read_text())
-        new = [x for p, x in records.items() if '/2026-12-05/' in p and x.get('edition') != '0.3.0']
+        new = [x for p, x in records.items() if '/2026-12-05/' in p and x.get('edition') not in {'0.3.0', '0.4.0'}]
         self.assertEqual(sum(x['representation'] == 'verbatim-prompt-text' for x in new), 37)
         self.assertEqual(sum(x['representation'] == 'static-prompt-fragment' for x in new), 41)
         self.assertEqual(sum(x['representation'] == 'static-constant-assembly' for x in new), 3)
@@ -79,13 +79,13 @@ class CollectionTests(unittest.TestCase):
         before = (ROOT / 'metadata/inventory.json').read_bytes()
         result = subprocess.run([sys.executable, str(ROOT / 'tools/verify.py')], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0)
-        self.assertIn('2466 files verified', result.stdout)
+        self.assertIn('2475 files verified', result.stdout)
         self.assertEqual(before, (ROOT / 'metadata/inventory.json').read_bytes())
 
     def test_long_form_length_and_word_counts(self):
         data = json.loads((ROOT / 'metadata/long-form.json').read_text())
         self.assertEqual(data['minimum_characters'], 5000)
-        self.assertEqual(len(data['records']), 9)
+        self.assertEqual(len(data['records']), 12)
         for record in data['records']:
             text = (ROOT / record['path']).read_text()
             self.assertEqual(len(text), record['characters'])
@@ -110,7 +110,7 @@ class CollectionTests(unittest.TestCase):
         edition = json.loads((ROOT / 'metadata/edition.json').read_text())
         records = json.loads((ROOT / 'metadata/sources.json').read_text())
         self.assertEqual(edition['added_files'], sum(x.get('edition') == edition['version'] for x in records.values()))
-        self.assertEqual(edition['long_form_files'], 9)
+        self.assertEqual(edition['long_form_files'], 12)
 
     def test_documentation_links_and_animated_assets(self):
         result = subprocess.run([sys.executable, str(ROOT / 'tools/check_docs.py')], capture_output=True, text=True)

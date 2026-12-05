@@ -18,3 +18,11 @@ metadata/sources.json pins official public-source additions to commits and disti
 Some base-snapshot files have collection-reference normalization. Their raw and stored hashes are distinguished in metadata/base-inventory.json. Internal aliases were materialized as ordinary files rather than executable links. Community records do not include collection-origin links and are not independently authenticated. Hashes identify this stored edition, not a vendor-signed original.
 
 For rights concerns, identify the affected repository path in a metadata-only report and explain the requested correction or removal. Do not repost sensitive or disputed text in the report. Maintainers may remove disputed material while assessing credible reports.
+
+## Edition 0.4.0: explicit custom/public separation
+
+Anthropic cookbook and quickstart prompt copies are MIT-licensed with their notices retained under `licenses/AnthropicCookbook` and `licenses/AnthropicQuickstarts`. They are public agent/session examples, not verified current product internals.
+
+The Meta Llama cookbook formatter has a file-specific Llama 2 Community License notice. Derived Llama Guard classifier templates retain that license and notice, plus the referenced acceptable-use policy, under `licenses/MetaLlamaCookbook`; the root cookbook MIT license does not override the source-file notice. Review eligibility, use and redistribution conditions and the separate model-checkpoint terms. These additions are not all open-source/MIT material.
+
+Four newly authored custom system prompts are separately classified in `metadata/community-prompts.json` and `Community-Authored` provider subfolders. They are original community text under the repository CC0 dedication, not Meta/Anthropic-authored prompts, product endorsements, or proof of model performance. See [the focused guide](docs/meta-anthropic.md).

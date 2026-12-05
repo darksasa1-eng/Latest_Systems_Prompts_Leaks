@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 — 2026-12-05
+
+- Added five public-source examples inside Anthropic and Meta: official research lead/subagent, autonomous coding-session instructions, and statically assembled full-policy Llama Guard 1/3 classifier templates.
+- Added four explicitly community-authored custom prompts, each over 11,000 characters, separated from public-source copies. No model inference or performance claims.
+- Preserved the Meta formatter’s file-specific Llama 2 Community License, notice and acceptable-use policy instead of incorrectly applying the repository MIT license.
+- Added a practical usage guide, an explicit-execution/dry-run runner, sixteen unexecuted evaluation cases, source/request tests and updated integrity metadata.
+- Total: 28 provider folders, 2,475 stored files, 129 researched public additions across fifteen projects, plus four custom prompts.
+
+
 ## 0.3.0 — 2026-12-05
 
 - Rebuilt the README as an editorial, provider-first guide with five animated sections, direct reading paths, a long-form shelf, and clear version labels.

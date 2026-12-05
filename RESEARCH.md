@@ -198,3 +198,9 @@ Every newly added public-source file below has a pinned official source and an e
 | [OpenDeepResearch/2026-12-05/transform-messages-into-research-topic-prompt.md](OpenDeepResearch/2026-12-05/transform-messages-into-research-topic-prompt.md) | static-workflow-prompt | 1945 | [Source](https://github.com/langchain-ai/open_deep_research/blob/1b7d2e80db9faa586165c60e09096dbbfd483a64/src/open_deep_research/prompts.py) |
 | [OpenHands/2026-12-05/planning-system-section.md](OpenHands/2026-12-05/planning-system-section.md) | static-prompt-fragment | 5265 | [Source](https://github.com/OpenHands/software-agent-sdk/blob/c3ee97ff651e1ed9876ba535777f817d7e2e410e/openhands-sdk/openhands/sdk/context/prompts/sections/planning.py) |
 | [OpenHands/2026-12-05/security-system-section.md](OpenHands/2026-12-05/security-system-section.md) | static-prompt-fragment | 2494 | [Source](https://github.com/OpenHands/software-agent-sdk/blob/c3ee97ff651e1ed9876ba535777f817d7e2e410e/openhands-sdk/openhands/sdk/context/prompts/sections/static.py) |
+
+## Edition 0.4.0: Meta and Anthropic
+
+Added five public-repository prompt examples from three pinned projects, plus four separately labeled original custom system prompts. See [the focused guide](docs/meta-anthropic.md) for exact files, representations, licenses, input contracts and evaluation limitations. Public additions total 129 across fifteen projects. Community prompts are not included in that public-source total.
+
+The two Meta classifier templates were statically assembled from AST-inspected constants and full policy category strings with `with_policy=True` semantics. Upstream code was not imported or executed. File-specific Llama 2 Community License terms were preserved. Official Anthropic Markdown files were copied verbatim. No new prompt has been model-executed; sixteen evaluation cases remain explicitly unrun.

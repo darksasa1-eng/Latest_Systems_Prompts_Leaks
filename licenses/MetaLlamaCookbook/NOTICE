@@ -1,0 +1,5 @@
+Copyright (c) Meta Platforms, Inc. and affiliates.
+This software may be used and distributed according to the terms of the Llama 2 Community License Agreement.
+
+The imported classifier templates derive from a source file with this specific notice. Do not treat them as MIT-only or as unrestricted content. See Llama-2-LICENSE.
+License text source: https://github.com/meta-llama/llama/blob/689c7f261b9c5514636ecc3c5fefefcbb3e6eed7/LICENSE

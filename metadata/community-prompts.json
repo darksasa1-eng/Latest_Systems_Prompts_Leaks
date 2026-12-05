@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "notice": "Original community-authored prompt text, not Meta or Anthropic official prompts. No model inference was performed. Static checks do not establish model performance, safety, or prompt-injection resistance.",
+  "records": [
+    {
+      "path": "Anthropic/Community-Authored/2026-12-05/claude-grounded-research-system.txt",
+      "provider": "Anthropic",
+      "classification": "community-authored",
+      "authenticity": "original-custom-prompt-not-vendor-official",
+      "created_on": "2026-12-05",
+      "purpose": "Long-document evidence synthesis and source-grounded research",
+      "characters": 11275,
+      "words": 1574,
+      "sha256": "19d9ad4b856961dfd51ef8914777a479c4109b153c94e02e9f6987138bfbc7d0",
+      "license": "CC0-1.0 (repository-authored text only)",
+      "model_execution_status": "not-run",
+      "quality_checks": "static-validation-only",
+      "guaranteed_working": false,
+      "research_basis": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "https://github.com/meta-llama/llama-cookbook/tree/2f22a9eb030f92d0e99227e57e9a1123af1f9532"
+      ]
+    },
+    {
+      "path": "Anthropic/Community-Authored/2026-12-05/claude-software-engineering-system.txt",
+      "provider": "Anthropic",
+      "classification": "community-authored",
+      "authenticity": "original-custom-prompt-not-vendor-official",
+      "created_on": "2026-12-05",
+      "purpose": "Repository-aware implementation and review",
+      "characters": 11664,
+      "words": 1626,
+      "sha256": "9c27225a69b2a305f4474feed2b427617dee3dcd3e82f3624bdae1f7598d17ed",
+      "license": "CC0-1.0 (repository-authored text only)",
+      "model_execution_status": "not-run",
+      "quality_checks": "static-validation-only",
+      "guaranteed_working": false,
+      "research_basis": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "https://github.com/meta-llama/llama-cookbook/tree/2f22a9eb030f92d0e99227e57e9a1123af1f9532"
+      ]
+    },
+    {
+      "path": "Meta/Community-Authored/2026-12-05/llama-grounded-analysis-system.txt",
+      "provider": "Meta",
+      "classification": "community-authored",
+      "authenticity": "original-custom-prompt-not-vendor-official",
+      "created_on": "2026-12-05",
+      "purpose": "Grounded document analysis and quantitative comparison",
+      "characters": 11442,
+      "words": 1692,
+      "sha256": "281a757bb303d0fb3f64cef8eb0aa774edf07e38e268028c07e9894ca19352fa",
+      "license": "CC0-1.0 (repository-authored text only)",
+      "model_execution_status": "not-run",
+      "quality_checks": "static-validation-only",
+      "guaranteed_working": false,
+      "research_basis": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "https://github.com/meta-llama/llama-cookbook/tree/2f22a9eb030f92d0e99227e57e9a1123af1f9532"
+      ]
+    },
+    {
+      "path": "Meta/Community-Authored/2026-12-05/llama-tool-operator-system.txt",
+      "provider": "Meta",
+      "classification": "community-authored",
+      "authenticity": "original-custom-prompt-not-vendor-official",
+      "created_on": "2026-12-05",
+      "purpose": "Bounded tool use, approvals, and uncertain-outcome recovery",
+      "characters": 11818,
+      "words": 1752,
+      "sha256": "ccd97be9e86e8656292e83040583ea47bff008afbaa779b11f415042829905a7",
+      "license": "CC0-1.0 (repository-authored text only)",
+      "model_execution_status": "not-run",
+      "quality_checks": "static-validation-only",
+      "guaranteed_working": false,
+      "research_basis": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "https://github.com/meta-llama/llama-cookbook/tree/2f22a9eb030f92d0e99227e57e9a1123af1f9532"
+      ]
+    }
+  ]
+}

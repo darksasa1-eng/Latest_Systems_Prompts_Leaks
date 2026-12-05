@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: 'Cite this collection edition for its curation and metadata; cite original pinned sources for individual third-party prompts.'
 title: 'Latest Systems Prompts Leaks: Public System Prompts and AI Agent Instructions'
 type: dataset
-version: 0.3.0
+version: 0.4.0
 date-released: '2026-12-05'
 url: 'https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks'
 repository-code: 'https://github.com/darksasa1-eng/Latest_Systems_Prompts_Leaks'
